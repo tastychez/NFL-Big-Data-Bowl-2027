@@ -1,24 +1,11 @@
-import pandas
-import os
+from nfl_big_data_bowl_2027.data import list_files, load_csv
 
-# Uncomment to setup dataset
-# import kagglehub
-# kagglehub.login()
-# # Download latest version
-# path = kagglehub.competition_download('nfl-big-data-bowl-2027')
+# First run downloads the competition via kagglehub (needs Kaggle credentials:
+# run `kagglehub.login()` once, or set KAGGLE_USERNAME / KAGGLE_KEY).
+# After that it's cached, so no per-computer paths are needed.
 
-# print("Path to competition files:", path)
+print(list_files())
 
-
-dhvan_path = "/home/dhvan/.cache/kagglehub/competitions/nfl-big-data-bowl-2027/nfl-big-data-bowl-2027"
-hong_path = ""
-
-# Change this for your computer
-path = dhvan_path
-
-files = [f for f in os.listdir(path) if os.path.isfile(os.path.join(path, f))]
-print(files)
-
-players = pandas.read_csv(path + "/players.csv")
+players = load_csv("player_career_successes")
 
 print(players)
