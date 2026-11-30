@@ -1,0 +1,21 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        ".python-version": true,
+        "pyproject.toml": true,
+        "uv.lock": true,
+        ".venv": true,
+        ".vscode": true
+    },
+    "hide-files.files": [
+        ".python-version",
+        "pyproject.toml",
+        "uv.lock",
+        ".venv",
+        ".vscode"
+    ]
+}
